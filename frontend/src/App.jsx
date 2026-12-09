@@ -1,28 +1,47 @@
 
-import { useEffect, useState } from 'react';
-import api from './services/api';
+import { Navigate, Route, Routes } from 'react-router-dom';
+
+import Login from './pages/Login';
+import Register from './pages/Register';
+import Dashboard from './pages/Dashboard';
+import Documents from './pages/Documents';
+
+import DashboardLayout from './layouts/DashboardLayout';
+import DocumentDetail from './pages/DocumentDetail';
+import AddDocument from './pages/AddDocument';
 
 function App() {
-    const [message, setMessage] = useState('Connecting...');
-
-    useEffect(() => {
-        api.get('health/')
-            .then((response) => {
-                setMessage(response.data.message);
-            })
-            .catch((error) => {
-                console.error('API Error:', error);
-                setMessage('Backend connection failed!');
-            });
-    }, []);
+    const token = sessionStorage.getItem('accessToken');
 
     return (
-        <div>
-            <h1>Revisor</h1>
-            <p>{message}</p>
-        </div>
+        <Routes>
+            <Route
+                path="/"
+                element={
+                    <Navigate
+                        to={token ? '/dashboard' : '/login'}
+                        replace
+                    />
+                }
+            />
+
+            <Route path="/register" element={<Register />} />
+            <Route path="/login" element={<Login />} />
+
+            <Route element={<DashboardLayout />}>
+                <Route path="/dashboard" element={<Dashboard />} />
+                <Route path="/documents" element={<Documents />} />
+                <Route path="/documents/add" element={<AddDocument />} />
+                <Route path="/documents/:id" element={<DocumentDetail />} />
+                
+            </Route>
+
+            <Route
+                path="*"
+                element={<Navigate to="/" replace />}
+            />
+        </Routes>
     );
 }
 
 export default App;
-

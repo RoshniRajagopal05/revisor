@@ -1,0 +1,157 @@
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    width: 100%;
+}
+
+.passwordHint {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: -4px;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.passwordHint svg {
+    flex-shrink: 0;
+    margin-top: 1px;
+    color: #A95D75;
+}
+
+.loginText {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    text-align: center;
+}
+
+.loginText a {
+    color: #71384F;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.loginText a:hover {
+    color: #A95D75;
+    text-decoration: underline;
+}
+
+.generalError {
+    padding: 13px 15px;
+    border: 1px solid #E9C4CA;
+    border-radius: 11px;
+    background: #F9E8EB;
+    color: #A73549;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.successPanel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 17px;
+    padding: 30px 22px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: #FFFFFF;
+    text-align: center;
+}
+
+.successPanel > svg {
+    color: var(--color-success);
+}
+
+.successPanel h3 {
+    color: var(--color-burgundy);
+    font-family: var(--font-heading);
+    font-size: 27px;
+}
+
+.successPanel p {
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.submitLink {
+    display: inline-flex;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 12px;
+    background: #71384F;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 200ms ease;
+}
+
+.submitLink:hover {
+    background: #5D2B40;
+}
+
+
+.passwordStrength {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: -8px;
+}
+
+.strengthHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.weak {
+    color: #C04B5B;
+}
+
+.fair {
+    color: #B17A37;
+}
+
+.strong {
+    color: #397A5B;
+}
+
+.strengthMeter {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+.strengthSegment {
+    height: 5px;
+    border-radius: 10px;
+    background: #EADDE1;
+    transition: background 200ms ease;
+}
+
+.strengthMeter.weak .strengthSegment.active {
+    background: #C04B5B;
+}
+
+.strengthMeter.fair .strengthSegment.active {
+    background: #D5A04D;
+}
+
+.strengthMeter.strong .strengthSegment.active {
+    background: #397A5B;
+}
+
+.strengthHint {
+    color: var(--color-text-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+

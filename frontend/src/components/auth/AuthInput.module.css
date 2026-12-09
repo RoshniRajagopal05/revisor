@@ -1,0 +1,83 @@
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+}
+
+.label {
+    color: var(--color-burgundy);
+    font-size: 14px;
+    font-weight: 650;
+    letter-spacing: 0.1px;
+}
+
+.inputWrapper {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 54px;
+    border: 1px solid #E6D5DA;
+    border-radius: 12px;
+    background: #FFFEFE;
+    transition: border-color 200ms ease,
+                box-shadow 200ms ease,
+                background 200ms ease;
+}
+
+.inputWrapper:hover {
+    border-color: #CFA7B2;
+}
+
+.inputWrapper:focus-within {
+    border-color: #A95D75;
+    box-shadow: 0 0 0 4px rgba(169, 93, 117, 0.12);
+    background: #FFFFFF;
+}
+
+.inputError {
+    border-color: var(--color-error);
+}
+
+.input {
+    width: 100%;
+    min-width: 0;
+    padding: 15px 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-text-primary);
+    font-size: 14px;
+}
+
+.input::placeholder {
+    color: #A38C95;
+}
+
+.visibilityButton {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: #927D86;
+    transition: color 200ms ease;
+}
+
+.visibilityButton:hover {
+    color: #71384F;
+}
+
+.errorMessage {
+    display: block;
+    margin-top: 1px;
+    color: #B54757;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+}

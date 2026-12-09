@@ -1,0 +1,289 @@
+
+.authPage {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    background: var(--color-ivory);
+}
+
+/* Brand panel */
+
+.brandPanel {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: clamp(32px, 5vw, 76px);
+    background:
+        radial-gradient(circle at 85% 85%, #593143 0%, transparent 38%),
+        linear-gradient(145deg, #29151F, #351B29);
+    color: var(--color-ivory);
+}
+
+.brandContent {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 530px;
+    margin: 0 auto;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--color-ivory);
+}
+
+.logoIcon {
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    border: 1px solid rgba(217, 154, 169, 0.5);
+    border-radius: 15px;
+    color: var(--color-rose);
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.logoText {
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.logoText > span {
+    color: var(--color-rose);
+}
+
+.brandMessage {
+    margin-top: clamp(65px, 10vh, 115px);
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-rose);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.brandMessage h1 {
+    margin-top: 25px;
+    font-family: var(--font-heading);
+    font-size: clamp(40px, 4.3vw, 64px);
+    font-weight: 500;
+    line-height: 1.16;
+    letter-spacing: -1.7px;
+}
+
+.brandMessage h1 span {
+    color: var(--color-rose);
+    font-style: italic;
+}
+
+.brandMessage p {
+    max-width: 440px;
+    margin-top: 25px;
+    color: #E2D0D6;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.featureList {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+    margin-top: 43px;
+}
+
+.featureList div {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #F0E4E8;
+    font-size: 14px;
+}
+
+.featureList svg {
+    flex-shrink: 0;
+    color: var(--color-rose);
+}
+
+.brandFooter {
+    margin-top: 48px;
+    color: #C8ABB6;
+    font-size: 12px;
+}
+
+.decorativeCircle,
+.decorativeCircleTwo {
+    position: absolute;
+    border: 1px solid rgba(217, 154, 169, 0.13);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.decorativeCircle {
+    width: 430px;
+    height: 430px;
+    top: -190px;
+    right: -170px;
+}
+
+.decorativeCircleTwo {
+    width: 540px;
+    height: 540px;
+    bottom: -330px;
+    right: -210px;
+}
+
+/* Form panel */
+
+.formPanel {
+    min-width: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(24px, 4vh, 45px) clamp(22px, 5vw, 75px);
+    background: var(--color-ivory);
+}
+
+.formContainer {
+    width: 100%;
+    max-width: 490px;
+    padding: clamp(25px, 3vw, 43px);
+    border: 1px solid rgba(234, 217, 222, 0.9);
+    border-radius: 25px;
+    background: #FFFFFF;
+    box-shadow: 0 20px 65px rgba(41, 21, 31, 0.07);
+}
+
+.formHeading {
+    margin-bottom: 30px;
+}
+
+.formHeading h2 {
+    color: var(--color-burgundy);
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 3vw, 39px);
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.formHeading p {
+    margin-top: 10px;
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.mobileLogo {
+    display: none;
+}
+
+.formFooter {
+    margin-top: 24px;
+    color: var(--color-text-muted);
+    font-size: 11px;
+    text-align: center;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+    .authPage {
+        grid-template-columns: 0.85fr 1.15fr;
+    }
+
+    .brandPanel {
+        padding: 35px;
+    }
+
+    .brandMessage h1 {
+        font-size: 43px;
+    }
+
+    .formPanel {
+        padding: 30px 24px;
+    }
+}
+
+@media (max-width: 760px) {
+    .authPage {
+        display: block;
+    }
+
+    .brandPanel {
+        display: none;
+    }
+
+    .formPanel {
+        min-height: 100vh;
+        min-height: 100svh;
+        justify-content: flex-start;
+        padding: 30px 20px;
+    }
+
+    .formContainer {
+        max-width: 480px;
+        margin: auto;
+    }
+
+    .mobileLogo {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        margin-bottom: 35px;
+        color: var(--color-burgundy);
+        font-size: 26px;
+        font-weight: 800;
+        letter-spacing: 2px;
+    }
+
+    .mobileLogo svg {
+        color: var(--color-rose);
+    }
+}
+
+@media (max-height: 760px) and (min-width: 761px) {
+    .brandPanel {
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+    .brandMessage {
+        margin-top: 38px;
+    }
+
+    .brandMessage p {
+        margin-top: 15px;
+    }
+
+    .featureList {
+        gap: 12px;
+        margin-top: 24px;
+    }
+
+    .brandFooter {
+        margin-top: 24px;
+    }
+
+    .formPanel {
+        justify-content: flex-start;
+        padding-top: 22px;
+        padding-bottom: 22px;
+    }
+
+    .formFooter {
+        margin-top: 15px;
+    }
+}

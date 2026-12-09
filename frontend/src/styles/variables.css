@@ -1,0 +1,40 @@
+
+:root {
+    /* Brand colours */
+    --color-burgundy: #29151F;
+    --color-burgundy-light: #49303B;
+    --color-rose: #D99AA9;
+
+    /* Backgrounds */
+    --color-ivory: #FAF1F2;
+    --color-blush: #F1E4E7;
+    --color-white: #FFFFFF;
+
+    /* Text */
+    --color-text-primary: #29151F;
+    --color-text-secondary: #806873;
+    --color-text-muted: #A38C95;
+
+    /* Feedback */
+    --color-success: #397A5B;
+    --color-error: #B54757;
+
+    /* Borders and shadows */
+    --color-border: #EAD9DE;
+    --shadow-card: 0 16px 45px rgba(41, 21, 31, 0.08);
+    --shadow-button: 0 8px 20px rgba(41, 21, 31, 0.16);
+
+    /* Border radius */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
+    --radius-xl: 30px;
+
+    /* Typography */
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    /* Layout */
+    --container-width: 1200px;
+    --transition: 200ms ease;
+}
