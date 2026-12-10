@@ -1,0 +1,43 @@
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+}
+
+.generalError {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px 15px;
+    border: 1px solid #E9C4CA;
+    border-radius: 11px;
+    background: #F9E8EB;
+    color: #A73549;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.generalError svg {
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.registerText {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    text-align: center;
+}
+
+.registerText a {
+    color: #71384F;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.registerText a:hover {
+    color: #A95D75;
+    text-decoration: underline;
+}

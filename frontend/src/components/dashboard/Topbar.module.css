@@ -1,0 +1,147 @@
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    min-height: 82px;
+    padding: 15px 38px;
+    border-bottom: 1px solid var(--color-border);
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(12px);
+}
+
+.searchWrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: min(390px, 100%);
+    padding: 12px 15px;
+    border: 1px solid var(--color-border);
+    border-radius: 11px;
+    background: #FAF8F8;
+    color: var(--color-text-muted);
+    transition: border-color 180ms ease,
+                box-shadow 180ms ease;
+}
+
+.searchWrapper:focus-within {
+    border-color: #C38A9C;
+    box-shadow: 0 0 0 3px rgba(217, 154, 169, 0.12);
+}
+
+.searchWrapper input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-burgundy);
+    font-size: 13px;
+}
+
+.searchWrapper input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.shortcut {
+    padding: 3px 7px;
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    color: var(--color-text-muted);
+    font-size: 10px;
+}
+
+.rightSection {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    width: 41px;
+    height: 41px;
+    border: 1px solid #E8CCD4;
+    border-radius: 50%;
+    background: #F4E7EB;
+    color: #71384F;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.userDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.username {
+    color: var(--color-burgundy);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.userRole {
+    color: var(--color-text-muted);
+    font-size: 11px;
+}
+
+.logoutButton {
+    display: grid;
+    place-items: center;
+    width: 39px;
+    height: 39px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: var(--color-text-secondary);
+    transition: all 180ms ease;
+}
+
+.logoutButton:hover {
+    border-color: #D9A5B4;
+    background: #F9ECEF;
+    color: #71384F;
+}
+
+@media (max-width: 650px) {
+    .topbar {
+        min-height: 70px;
+        padding: 12px 18px;
+        gap: 12px;
+    }
+
+    .searchWrapper {
+        padding: 10px;
+    }
+
+    .shortcut {
+        display: none;
+    }
+
+    .rightSection {
+        gap: 10px;
+    }
+
+    .userDetails {
+        display: none;
+    }
+}
+
+@media (max-width: 400px) {
+    .searchWrapper {
+        width: auto;
+        flex: 1;
+    }
+}

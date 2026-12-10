@@ -1,0 +1,38 @@
+
+.dashboard {
+    min-height: 100vh;
+    background: var(--color-ivory);
+}
+
+.mainArea {
+    min-height: 100vh;
+    margin-left: 260px;
+}
+
+.content {
+    width: 100%;
+    max-width: 1600px;
+    min-height: calc(100vh - 82px);
+    margin: 0 auto;
+    padding: 38px;
+}
+
+.loading {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    background: var(--color-ivory);
+    color: var(--color-burgundy);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+@media (max-width: 760px) {
+    .mainArea {
+        margin-left: 0;
+    }
+
+    .content {
+        padding: 24px 18px;
+    }
+}

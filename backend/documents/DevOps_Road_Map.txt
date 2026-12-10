@@ -1,0 +1,69 @@
+DevOps Road Map
+
+1 -> (scripting) (python, bash, go lang)
+code academy
+hacker ranks
+scalar topics
+
+
+2 -> basic data structure (list, dictionary, queque, stack)
+code help channel on yt
+apna college yt
+scalar topics
+leet code
+
+
+3-> good with systems
+linux internals 
+basics of computer netwoks
+basics of memory management
+analyzing cpu process
+kodekloud
+
+
+
+4 -> understanding the tools
+git
+docker
+kubernetes
+ci cd pipelines (jenkins)
+ansible/ chef/puppet
+terraform
+observability ELK(elastic search logstach kibana) cloudwatch
+sentry -> alarming system
+prometheus, grafana
+learn the tools quickly
+
+5-> cloud system
+aws -> manage services, deployment, bunch of case studies, IAM, VPC
+azure
+google cloud system
+idm cloud
+
+
+6-> System designs
+
+
+
+1.HOW TO LEARN
+active learning
+
+2.SHOW CASE OUR SKILL
+external proof
+experience
+
+certification for cloud role
+
+3. projects with users
+eg:
+roket chat
+matter most
+plane
+
+
+6.salaries
+levels fyi --> research for salaries
+ambition box
+glass doors
+
+
